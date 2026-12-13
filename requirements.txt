@@ -1,0 +1,12 @@
+langgraph
+fastapi
+uvicorn
+openai
+qdrant-client==1.15.1
+neo4j
+pymupdf
+easyocr
+opentelemetry-sdk
+opentelemetry-exporter-otlp-proto-http
+prometheus-client
+pytest
